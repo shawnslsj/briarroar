@@ -1,0 +1,8 @@
+{
+  "name": "briar-birthday-invite",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^8.0.0",
+    "@netlify/functions": "^2.0.0"
+  }
+}
